@@ -45,7 +45,7 @@
 	url = https://github.com/minecraft-linux/mcpelauncher-core.git
 [submodule "mcpelauncher-client"]
 	path = mcpelauncher-client
-	url = https://github.com/minecraft-linux/mcpelauncher-client.git
+	url = https://github.com/wormeyman/mcpelauncher-client.git
 [submodule "arg-parser"]
 	path = arg-parser
 	url = https://github.com/minecraft-linux/arg-parser.git
